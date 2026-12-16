@@ -30,7 +30,6 @@ I primarily work with the PHP ecosystem, especially Laravel, while continuously 
 - Nginx, PHP-FPM
 - Podman, Docker
 - Git, GitHub
-- Windows Development Environment
 
 **Tools & Testing**
 - Composer, npm
