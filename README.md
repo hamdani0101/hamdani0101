@@ -44,9 +44,7 @@ I primarily work with the PHP ecosystem, especially Laravel, while continuously 
 ### 🚀 What I'm Working On
 
 - **Laravel Ecosystem** — Modernizing and maintaining legacy applications using modern Laravel and PHP.
-- **WaveDev Manager** — Building a Laragon-like local development environment manager using WPF, C#, and native Windows binaries.
 - **Developer Tools** — Exploring automation, infrastructure management, and development productivity tools.
-- **Game Reverse Engineering** — Exploring game architecture, protocol analysis, and C# development.
 
 ---
 
@@ -58,8 +56,6 @@ I primarily work with the PHP ecosystem, especially Laravel, while continuously 
 - Linux Server Administration
 - DevOps & Infrastructure Automation
 - Software Architecture & Clean Code
-- Reverse Engineering & System Analysis
-
 ---
 
 ### 📊 GitHub Statistics
